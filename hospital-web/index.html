@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hospital Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="loginScreen" class="login">
+    <form id="loginForm" class="card">
+      <h1>Hospital Management System</h1>
+      <p>Sign in to continue</p>
+      <label>
+        Username
+        <input id="username" autocomplete="username" required>
+      </label>
+      <label>
+        Password
+        <input id="password" type="password" autocomplete="current-password" required>
+      </label>
+      <label class="check">
+        <input id="showPassword" type="checkbox">
+        Show password
+      </label>
+      <p id="loginError" class="error" role="alert"></p>
+      <button class="btn">Log in</button>
+    </form>
+  </div>
+  <div id="shell" hidden>
+    <aside>
+      <h2>Hospital System</h2>
+      <nav>
+        <a href="#dashboard" data-link="dashboard">
+          Dashboard
+        </a>
+        <a href="patients.html" data-link="patients">
+          Patients
+        </a>
+        <a href="#doctors" data-link="doctors">
+          Doctors
+        </a>
+        <a href="appointments.html" data-link="appointments">
+          Appointments
+        </a>
+        <a href="queue.html" data-link="queue">
+          Queue
+        </a>
+        <a href="#records" data-link="records">
+          Records
+        </a>
+        <a href="#reports" data-link="reports">
+          Reports
+        </a>
+        <a href="#help" data-link="help">
+          Help
+        </a>
+      </nav>
+      <button id="theme" type="button">
+        Light / Dark
+      </button>
+      <button id="logout" type="button">
+        Log out
+      </button>
+    </aside>
+    <main>
+      <header class="topbar">
+        <span>Welcome</span>
+        <span id="today"></span>
+      </header>
+      <section id="view-dashboard" class="view" hidden>
+        <p class="intro">
+          Overview of the hospital today.
+        </p>
+        <div class="content"></div>
+        <details>
+          <summary>
+            Tips
+          </summary>
+          <ul>
+            <li>
+              Check the number of waiting patients.
+            </li>
+            <li>
+              Review upcoming appointments.
+            </li>
+          </ul>
+        </details>
+      </section>
+      <section id="view-doctors" class="view" hidden>
+        <p class="intro">
+          Manage doctors and their departments.
+        </p>
+        <div class="content"></div>
+        <details>
+          <summary>
+            Tips
+          </summary>
+          <ul>
+            <li>
+              Choose the correct department.
+            </li>
+            <li>
+              A linked doctor cannot be deleted.
+            </li>
+          </ul>
+        </details>
+      </section>
+      <section id="view-records" class="view" hidden>
+        <p class="intro">
+          Keep visit records.
+        </p>
+        <div class="content"></div>
+        <details>
+          <summary>
+            Tips
+          </summary>
+          <ul>
+            <li>
+              Record the diagnosis and treatment.
+            </li>
+            <li>
+              Use made-up information in this demo.
+            </li>
+          </ul>
+        </details>
+      </section>
+      <section id="view-reports" class="view" hidden>
+        <p class="intro">
+          Summaries and data export.
+        </p>
+        <div class="content"></div>
+        <details>
+          <summary>
+            Tips
+          </summary>
+          <ul>
+            <li>
+              Export tables as CSV files.
+            </li>
+            <li>
+              Print the page for a paper copy.
+            </li>
+          </ul>
+        </details>
+      </section>
+      <section id="view-help" class="view" hidden>
+        <h1>Help</h1>
+        <div class="content card">
+          <h3>Getting started</h3>
+          <ol>
+            <li>Add doctors.</li>
+            <li>Register patients.</li>
+            <li>Book appointments or add walk-ins.</li>
+            <li>Record the visit.</li>
+          </ol>
+          <h3>About your data</h3>
+          <p>Data is stored only in this browser.</p>
+        </div>
+      </section>
+      <footer>
+        Hospital Management System
+      </footer>
+    </main>
+  </div>
+  <script src="js/app.js"></script>
+  <script src="js/start.js"></script>
+</body>
+</html>
